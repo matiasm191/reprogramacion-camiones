@@ -10,3 +10,18 @@ export {
   type AssignmentResult,
   type HungarianOptions,
 } from './hungarian'
+
+export {
+  greedyInsertion,
+  insertionHeuristic,
+  InvalidInsertionProblemError,
+  regret2Insertion,
+  type InsertionJob,
+  type InsertionOptions,
+  type InsertionProblem,
+  type InsertionResult,
+  type InsertionStrategy,
+  type InsertionVehicle,
+  type RouteStop,
+  type VehicleRoute,
+} from './insertion'
