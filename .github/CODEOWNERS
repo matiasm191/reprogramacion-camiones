@@ -1,15 +1,15 @@
-# Reemplazar @DEV_B_GITHUB por el usuario de GitHub del Dev B.
 # Dev A: @toniovo
+# Dev B: @matiasm191
 
 *                           @toniovo
 
-/packages/domain/           @toniovo @DEV_B_GITHUB
-/.github/                   @toniovo @DEV_B_GITHUB
+/packages/domain/           @toniovo @matiasm191
+/.github/                   @toniovo @matiasm191
 
 /apps/web/                  @toniovo
 /packages/simulator/        @toniovo
 /packages/ai-orchestrator/  @toniovo
 
-/packages/validator/        @DEV_B_GITHUB
-/packages/fallback-solver/  @DEV_B_GITHUB
-/services/                  @DEV_B_GITHUB
+/packages/validator/        @matiasm191
+/packages/fallback-solver/  @matiasm191
+/services/                  @matiasm191
