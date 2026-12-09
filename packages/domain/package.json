@@ -1,0 +1,17 @@
+{
+  "name": "@rc/domain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Contrato compartido: entidades, esquemas Zod, schemaVersion y fixtures. Dueños: A + B.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@rc/validator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Validación de restricciones duras (capacidad, compatibilidad, horas de conductor, ventanas, cortes), común a IA, solver y offline. Dueño: B.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@rc/domain": "workspace:*"
+  }
+}

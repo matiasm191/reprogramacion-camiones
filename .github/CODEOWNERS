@@ -1,0 +1,15 @@
+# Dev A: @toniovo
+# Dev B: @matiasm191
+
+*                           @toniovo
+
+/packages/domain/           @toniovo @matiasm191
+/.github/                   @toniovo @matiasm191
+
+/apps/web/                  @toniovo
+/packages/simulator/        @toniovo
+/packages/ai-orchestrator/  @toniovo
+
+/packages/validator/        @matiasm191
+/packages/fallback-solver/  @matiasm191
+/services/                  @matiasm191

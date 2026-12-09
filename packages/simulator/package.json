@@ -1,0 +1,17 @@
+{
+  "name": "@rc/simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Motor de eventos discretos: reloj, demoras, clima, cortes y fallas mecánicas con semilla reproducible. Dueño: A.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@rc/domain": "workspace:*"
+  }
+}

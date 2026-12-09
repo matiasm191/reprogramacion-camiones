@@ -1,0 +1,17 @@
+{
+  "name": "@rc/fallback-solver",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Solver offline en TypeScript puro: greedy + regret-2, 2-opt/or-opt, Húngaro para turnos y Dijkstra. Sin internet ni IA. Dueño: B.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@rc/domain": "workspace:*"
+  }
+}

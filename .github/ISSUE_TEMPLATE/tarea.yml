@@ -1,0 +1,38 @@
+name: Tarea de sprint
+description: Historia o tarea del backlog
+title: 'feat(modulo): '
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Módulo
+      options:
+        - domain
+        - web
+        - simulator
+        - ai-orchestrator
+        - validator
+        - fallback-solver
+        - optimizer
+        - predictor
+        - infra/ci
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Dueño
+      options: [A, B, A + B]
+    validations:
+      required: true
+  - type: input
+    id: sprint
+    attributes:
+      label: Sprint
+      placeholder: '0'
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción y criterios de aceptación
+    validations:
+      required: true
