@@ -1,0 +1,17 @@
+{
+  "name": "@rc/ai-orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agente LLM (AI SDK + AI Gateway) que llama a solve, validate y predict como tools y explica la decisión en español. Dueño: A.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@rc/domain": "workspace:*"
+  }
+}

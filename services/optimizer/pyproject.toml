@@ -1,0 +1,22 @@
+[project]
+name = "rc-optimizer"
+version = "0.1.0"
+description = "Solver principal: VRPTW con OR-Tools, CP-SAT para turnos de recepción y reparación local con término de estabilidad."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "ortools>=9.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "httpx>=0.27", "ruff>=0.7"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
