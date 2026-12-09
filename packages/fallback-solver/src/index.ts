@@ -25,3 +25,14 @@ export {
   type RouteStop,
   type VehicleRoute,
 } from './insertion'
+
+export {
+  LOCAL_SEARCH_OPERATORS,
+  localSearch,
+  solveRouting,
+  type LocalSearchOperator,
+  type LocalSearchOptions,
+  type LocalSearchResult,
+  type RouteSequences,
+  type SolveRoutingOptions,
+} from './local-search'

@@ -73,7 +73,8 @@ export class InvalidInsertionProblemError extends Error {
   override name = 'InvalidInsertionProblemError'
 }
 
-interface NormalizedJob {
+/** @internal Compartido con `local-search.ts`; no se exporta desde `index.ts`. */
+export interface NormalizedJob {
   node: number
   demand: number
   serviceTime: number
@@ -81,7 +82,8 @@ interface NormalizedJob {
   latest: number
 }
 
-interface NormalizedVehicle {
+/** @internal */
+export interface NormalizedVehicle {
   startNode: number
   endNode: number
   capacity: number
@@ -89,7 +91,8 @@ interface NormalizedVehicle {
   shiftEnd: number
 }
 
-interface Schedule {
+/** @internal */
+export interface Schedule {
   stops: RouteStop[]
   travelTime: number
   end: number
@@ -114,7 +117,8 @@ function checkNonNegative(value: number, label: string, allowInfinity: boolean):
   if (!allowInfinity && !Number.isFinite(value)) fail(`${label}: debe ser finito.`)
 }
 
-function normalize(problem: InsertionProblem): {
+/** @internal */
+export function normalize(problem: InsertionProblem): {
   jobs: NormalizedJob[]
   vehicles: NormalizedVehicle[]
 } {
@@ -166,8 +170,11 @@ function normalize(problem: InsertionProblem): {
   return { jobs, vehicles }
 }
 
-/** Simula la secuencia; devuelve `null` si viola alguna ventana o el fin de turno. */
-function simulate(
+/**
+ * @internal
+ * Simula la secuencia; devuelve `null` si viola alguna ventana o el fin de turno.
+ */
+export function simulate(
   travelTime: readonly (readonly number[])[],
   jobs: readonly NormalizedJob[],
   vehicle: NormalizedVehicle,
